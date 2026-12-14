@@ -1,0 +1,13 @@
+name: evaluate-response
+description: Apply supported deterministic checks to a supplied response.
+inputs:
+  record:
+    type: object
+    required: true
+outputs:
+  valid:
+    type: boolean
+  results:
+    type: array
+  score:
+    type: object

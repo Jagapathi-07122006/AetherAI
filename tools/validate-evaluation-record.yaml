@@ -1,0 +1,9 @@
+name: validate-evaluation-record
+description: Validate a supplied prompt-response record and its explicit criteria.
+inputs:
+  record:
+    type: object
+    required: true
+outputs:
+  errors:
+    type: array

@@ -1,0 +1,11 @@
+name: generate-evaluation-report
+description: Produce a traceable report of per-criterion results and limitations.
+inputs:
+  record:
+    type: object
+    required: true
+outputs:
+  valid:
+    type: boolean
+  report:
+    type: object

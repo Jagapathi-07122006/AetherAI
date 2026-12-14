@@ -1,0 +1,10 @@
+spec_version: "0.1.0"
+name: aetherai
+version: "1.0.0"
+description: "A deterministic AI response evaluation assistant that scores supplied prompt-response pairs against an explicit rubric."
+tools:
+  - validate-evaluation-record
+  - evaluate-response
+  - generate-evaluation-report
+skills:
+  - rubric-grounded-ai-evaluation

@@ -1,0 +1,10 @@
+{
+  "prompt": "Explain photosynthesis",
+  "response": "Photosynthesis is the process by which plants use light energy to convert water and carbon dioxide into sugars.",
+  "criteria": [
+    {"id": "mentions_light", "type": "contains", "value": "light"},
+    {"id": "mentions_water", "type": "contains", "value": "water"},
+    {"id": "minimum_length", "type": "minimum_characters", "value": 50},
+    {"id": "has_response", "type": "not_empty"}
+  ]
+}
